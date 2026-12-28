@@ -1,20 +1,20 @@
 {
   "source": "OT DT - 27.12.2026.xlsx",
-  "previous_source": "OT DT - 25.12.2026.xlsx",
-  "comparison_from": "OT DT - 25.12.2026.xlsx",
+  "previous_source": "OT DT - 27.12.2026.xlsx",
+  "comparison_from": "OT DT - 27.12.2026.xlsx",
   "comparison_to": "OT DT - 27.12.2026.xlsx",
-  "updated": "2026-12-28T15:44:55",
+  "updated": "2026-12-28T17:05:23",
   "today": "2026-12-28",
   "invoice_count": 7232,
-  "party_count": 1667,
+  "party_count": 1664,
   "excluded_prefix_rows": 1248,
   "mintify_parties": 33,
-  "non_mintify_parties": 1634,
+  "non_mintify_parties": 1631,
   "total_pending": 188714267.41,
   "total_credit": 19442721.86,
   "net_outstanding": 169271545.55,
   "ignored_small_count": 121,
   "ignored_small_amount": 144.04,
   "salesman_source": "DSR MAPPING OCT26.xlsx",
-  "unassigned_salesman_parties": 423
+  "unassigned_salesman_parties": 422
 }
